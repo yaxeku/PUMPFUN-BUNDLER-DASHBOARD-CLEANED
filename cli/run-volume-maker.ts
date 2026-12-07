@@ -1,5 +1,5 @@
 import { Keypair, PublicKey } from "@solana/web3.js";
-import base58 from '../utils/vendor/bs58';
+import base58 from 'bs58';
 import fs from "fs";
 import path from "path";
 import { startVolumeMaker } from "./volume-maker";

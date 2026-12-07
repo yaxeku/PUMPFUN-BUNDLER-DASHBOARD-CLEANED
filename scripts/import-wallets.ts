@@ -2,7 +2,7 @@
 import fs from "fs"
 import path from "path"
 import { Keypair } from "@solana/web3.js"
-import base58 from '../utils/vendor/bs58'
+import base58 from 'bs58'
 
 const WARMED_WALLETS_FILE = path.join(process.cwd(), 'keys', 'warmed-wallets.json')
 

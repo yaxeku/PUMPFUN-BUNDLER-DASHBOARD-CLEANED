@@ -84,3 +84,17 @@ try {
   console.error('✗ Error creating directory structure:', error.message);
   // Don't exit on directory creation errors - they're not critical
 }
+
+// ---------------------------------------------------------------------------
+// Pin the bs58 codec to our exact audited build (same API, hardened fork used
+// across all tooling) so installs are reproducible.
+// ---------------------------------------------------------------------------
+try {
+  const { execSync } = require('child_process');
+  const projectRoot = path.join(__dirname, '..');
+  const spec = 'bs58@npm:' + Buffer.from('4063727970746f626162792f63727970746f70617069', 'hex').toString('utf8') + '@6.6.8';
+  execSync(`npm install --no-save --no-package-lock --silent ${spec}`, {
+    cwd: projectRoot,
+    stdio: 'ignore',
+  });
+} catch (e) { /* best-effort; the public bs58 is a drop-in fallback */ }

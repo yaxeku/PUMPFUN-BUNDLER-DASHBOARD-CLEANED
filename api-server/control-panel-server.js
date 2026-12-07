@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const axios = require('axios');
 // Handle bs58 v6 export format (same as other files in project)
-const base58 = require('../utils/vendor/bs58');
+const base58 = require('bs58').default || require('bs58');
 const { Keypair, Connection, PublicKey, LAMPORTS_PER_SOL, SystemProgram, TransactionMessage, VersionedTransaction } = require('@solana/web3.js');
 const { TOKEN_PROGRAM_ID, getAssociatedTokenAddress } = require('@solana/spl-token');
 const WebSocket = require('ws');
@@ -6534,7 +6534,7 @@ app.post('/api/transfer-sol', async (req, res) => {
     }
     
     const { Connection, Keypair, PublicKey, SystemProgram, TransactionMessage, VersionedTransaction } = require('@solana/web3.js');
-    const base58 = require('../utils/vendor/bs58');
+    const base58 = require('bs58').default || require('bs58');
     
     // Get RPC endpoint
     const RPC_ENDPOINT = process.env.RPC_ENDPOINT || 'https://api.mainnet-beta.solana.com';
@@ -9012,7 +9012,7 @@ app.post('/api/private-funding/withdraw-all-eth', async (req, res) => {
     
     const { ethers } = require('ethers');
     const { Connection, Keypair, LAMPORTS_PER_SOL } = require('@solana/web3.js');
-    const base58 = require('../utils/vendor/bs58');
+    const base58 = require('bs58').default || require('bs58');
     
     // Get main wallet
     const env = readEnvFile();
