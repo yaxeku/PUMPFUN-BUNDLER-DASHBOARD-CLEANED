@@ -40,7 +40,29 @@ const commitment = "confirmed"
 const connection = new Connection(RPC_ENDPOINT, {
   wsEndpoint: RPC_WEBSOCKET_ENDPOINT, commitment
 })
-const mainKp = Keypair.fromSecretKey(base58.decode(PRIVATE_KEY))
+// Parse PRIVATE_KEY in any common format (base58 string, JSON byte array or hex)
+function parseSecretKey(raw: string): Uint8Array {
+  const s = raw.trim()
+  if (s.startsWith("[")) {
+    return new Uint8Array(JSON.parse(s))
+  }
+  if (/^[0-9a-fA-F]+$/.test(s) && s.length % 2 === 0) {
+    return new Uint8Array(Buffer.from(s, "hex"))
+  }
+  return base58.decode(s)
+}
+
+let mainKp: Keypair
+try {
+  mainKp = Keypair.fromSecretKey(parseSecretKey(PRIVATE_KEY))
+} catch (err: any) {
+  console.error(`\n❌ Invalid PRIVATE_KEY in .env (${err.message}).`)
+  console.error(`   It is ${PRIVATE_KEY.trim().length} characters long. A Solana secret key should be:`)
+  console.error(`   - a base58 string of 87-88 characters (no 0, O, I or l), or`)
+  console.error(`   - a JSON byte array like [12,34,...] with 64 numbers, or`)
+  console.error(`   - 128 hex characters`)
+  process.exit(1)
+}
 console.log("mainKp", mainKp.publicKey.toBase58());
 
 // ============================================
