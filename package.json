@@ -53,7 +53,8 @@
     "test-market-cap": "ts-node cli/test-market-cap.ts",
     "archive-old-wallets": "ts-node scripts/archive-old-wallets.ts",
     "clean-old-wallets": "ts-node scripts/clean-old-wallets.ts",
-    "analyze-logos": "node scripts/analyze-and-rename-logos.js"
+    "analyze-logos": "node scripts/analyze-and-rename-logos.js",
+    "build": "npm --prefix frontend run build"
   },
   "license": "ISC",
   "devDependencies": {
