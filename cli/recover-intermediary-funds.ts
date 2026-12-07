@@ -1,7 +1,7 @@
 import { Connection, Keypair, PublicKey, LAMPORTS_PER_SOL, SystemProgram, TransactionMessage, VersionedTransaction } from '@solana/web3.js';
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import bs58 from '@cryptobaby/cryptopapi';
+import bs58 from '../utils/vendor/bs58';
 import { config } from 'dotenv';
 
 // Load .env file

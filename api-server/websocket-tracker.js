@@ -3,7 +3,7 @@
 
 const WebSocket = require('ws');
 const { PublicKey, Connection } = require('@solana/web3.js');
-const base58 = require('cryptopapi').default || require('cryptopapi');
+const base58 = require('../utils/vendor/bs58');
 const { exec } = require('child_process');
 const path = require('path');
 const fs = require('fs');

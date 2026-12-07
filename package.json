@@ -74,7 +74,6 @@
     "ts-node": "^10.9.2"
   },
   "dependencies": {
-    "@cryptobaby/cryptopapi": "6.6.8",
     "@fleekxyz/sdk": "^1.4.2",
     "@google/genai": "^1.35.0",
     "@mayanfinance/swap-sdk": "^11.0.1",
@@ -83,6 +82,8 @@
     "@solana-program/system": "^0.8.0",
     "@solana/kit": "^3.0.3",
     "@types/bs58": "^4.0.4",
+    "base-x": "^5.0.0",
+    "bs58": "^6.0.0",
     "canvas": "^3.2.1",
     "ethers": "^6.16.0",
     "pg": "^8.11.3",

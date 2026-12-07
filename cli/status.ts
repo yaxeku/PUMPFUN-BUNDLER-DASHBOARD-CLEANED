@@ -1,7 +1,7 @@
 import { Connection, Keypair, PublicKey, } from "@solana/web3.js"
 import { getAssociatedTokenAddressSync, getMint } from "@solana/spl-token";
 import { BN } from "bn.js";
-import base58 from "@cryptobaby/cryptopapi"
+import base58 from '../utils/vendor/bs58'
 
 import { readJson, retrieveEnvVariable, sleep } from "../utils"
 import { RPC_ENDPOINT, RPC_WEBSOCKET_ENDPOINT } from "../constants";

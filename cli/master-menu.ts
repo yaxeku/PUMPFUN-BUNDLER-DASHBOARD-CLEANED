@@ -1,6 +1,6 @@
 import * as readline from 'readline';
 import { Keypair } from "@solana/web3.js";
-import base58 from "@cryptobaby/cryptopapi";
+import base58 from '../utils/vendor/bs58';
 import fs from "fs";
 import path from "path";
 import { exec, spawn } from "child_process";

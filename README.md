@@ -9,6 +9,7 @@
 Pump.fun bundler that handles everything from launch to profit-taking with a beautiful React dashboard. Uses Jito bundles for coordinated buys, includes auto-sell, wallet management, and real-time P&L tracking.
 
 **Connect with us:**
+- GitHub: [@xekku](https://github.com/xekku)
 - Telegram: [@Xekku](https://t.me/xekku)
 
 ## ✨ Key Features
@@ -165,3 +166,7 @@ This software is provided "as is" without warranty. Use at your own risk. Always
 ---
 
 **Built for the Solana community by traders, for traders.**
+
+## 👤 Credits
+
+Created, maintained and fully funded by **[@xekku](https://github.com/xekku)** — all design, development and testing.

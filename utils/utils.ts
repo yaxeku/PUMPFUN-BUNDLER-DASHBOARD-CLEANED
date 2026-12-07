@@ -4,7 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import { Worker } from 'worker_threads';
 import { cpus } from 'os';
-import base58 from '@cryptobaby/cryptopapi';
+import base58 from './codec';
 
 dotenv.config();
 

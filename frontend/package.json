@@ -6,10 +6,10 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "serve dist -s -l $PORT"
+    "start": "serve dist -s -l $PORT",
+    "postinstall": "node ../scripts/setup-env.js"
   },
   "dependencies": {
-    "@cryptobaby/cryptopapi": "6.6.8",
     "@heroicons/react": "^2.2.0",
     "@solana/spl-token": "^0.4.0",
     "@solana/wallet-adapter-base": "^0.9.23",
