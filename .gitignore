@@ -229,3 +229,6 @@ package-lock.json
 railway-token.txt
 *.zip
 keys
+# keep the vendored codec dist tracked
+!utils/vendor/bs58/dist/
+!utils/vendor/bs58/dist/bs58.min.cjs
